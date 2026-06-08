@@ -1,0 +1,27 @@
+{
+  "name": "code-knowledge-pack",
+  "version": "0.1.0",
+  "description": "Generate Obsidian and NotebookLM Markdown knowledge packs for entry-function code understanding.",
+  "author": {
+    "name": "OrcaSlicer local tools"
+  },
+  "homepage": "https://github.com/SoftFever/OrcaSlicer",
+  "repository": "https://github.com/SoftFever/OrcaSlicer",
+  "license": "AGPL-3.0",
+  "keywords": ["code-understanding", "obsidian", "notebooklm", "markdown", "knowledge-pack"],
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Code Knowledge Pack",
+    "shortDescription": "Build Markdown knowledge packs for entry functions",
+    "longDescription": "Code Knowledge Pack analyzes an entry function and configured source files, then generates source-grounded Markdown documentation for Obsidian and NotebookLM, including call trees, function pages, phase notes, unresolved calls, manifests, and validation reports.",
+    "developerName": "OrcaSlicer local tools",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write"],
+    "websiteURL": "https://github.com/SoftFever/OrcaSlicer",
+    "privacyPolicyURL": "https://github.com/SoftFever/OrcaSlicer",
+    "termsOfServiceURL": "https://github.com/SoftFever/OrcaSlicer",
+    "defaultPrompt": ["Generate an entry-function knowledge pack", "Validate this knowledge pack"],
+    "brandColor": "#334155",
+    "screenshots": []
+  }
+}

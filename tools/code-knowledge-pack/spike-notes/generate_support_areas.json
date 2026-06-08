@@ -1,0 +1,19 @@
+{
+  "totalCallSites": 1810,
+  "resolvedCallSites": 171,
+  "unresolvedCallSites": 1639,
+  "unresolvedRate": 0.905524861878453,
+  "warnings": [
+    {
+      "code": "parse_warning",
+      "message": "Tree-sitter full-file parse failed for src/libslic3r/Support/TreeSupport3D.cpp; using source-scan fallback.",
+      "file": "src/libslic3r/Support/TreeSupport3D.cpp"
+    },
+    {
+      "code": "parse_warning",
+      "message": "Tree-sitter full-file parse failed for src/libslic3r/Support/TreeSupportCommon.hpp; using source-scan fallback.",
+      "file": "src/libslic3r/Support/TreeSupportCommon.hpp"
+    }
+  ],
+  "compileCommandsFound": false
+}
